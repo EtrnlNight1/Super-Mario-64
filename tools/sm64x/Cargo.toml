@@ -1,0 +1,20 @@
+[package]
+name = "sm64x"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sm64-rom.workspace = true
+sm64-mio0.workspace = true
+sm64-level.workspace = true
+sm64-sim.workspace = true
+sm64-gfx.workspace = true
+
+[lints]
+workspace = true

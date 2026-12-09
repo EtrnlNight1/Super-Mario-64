@@ -1,0 +1,43 @@
+/target/
+# Game-derived material stays local except labelled documentation showcase screenshots.
+.cache/
+extracted/
+traces/
+roms/
+*.[zZ]64
+*.[vV]64
+*.[nN]64
+*.[rR][oO][mM]
+*.[bB][iI][nN]
+*.[zZ][iI][pP]
+*.7z
+*.rar
+__pycache__/
+*.pyc
+.DS_Store
+
+# Local agent sessions and runtime artifacts (not source/test fixtures).
+.pi/
+/captures/
+/screenshots/
+/saves/
+/savestates/
+/logs/
+*.sav
+*.sra
+*.eep
+*.fla
+*.state
+*.st
+*.m64
+*.log
+*.log.*
+.sm64-shot-*.tmp
+/core
+/core.*
+*.core
+*.dmp
+# Keep images scoped to private output directories; do not hide authored fixtures.
+.env
+.env.*
+!.env.example
